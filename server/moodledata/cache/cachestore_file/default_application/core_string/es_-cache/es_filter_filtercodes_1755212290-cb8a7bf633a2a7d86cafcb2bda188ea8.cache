@@ -1,0 +1,143 @@
+a:79:{s:5:"brief";s:7:"Resumen";s:19:"categorycardshowpic";s:29:"Mostrar fondo {categorycards}";s:24:"categorycardshowpic_desc";s:146:"Si se habilita, mostrará un color o un modelo para la etiqueta {categorycards} similar a las imágenes del curso cuando no se especifique imagen.";s:21:"chartprogressbarlabel";s:27:"{$a->etiqueta}: {$a->valor}";s:14:"contentmissing";s:78:"<h1>Falta contenido.</h1><p>Por favor, informe al encargado de la página.</p>";s:18:"coursecardsbyenrol";s:39:"{coursecardsbyenrol} tarjetas máximas.";s:23:"coursecardsbyenrol_desc";s:140:"Número máximo de tarjetas de curso a mostrar para la etiqueta {coursecardsbyenrol}. Ajustar a cero para no poner límite (no recomendado).";s:17:"coursecardsformat";s:33:"Disposición de tarjetas de curso";s:22:"coursecardsformat_desc";s:368:"Mostrar {coursecards}, {coursecardsbyenrol} y {mycoursescards} así:<br>
+<ul>
+<li><strong>Vertical</strong>: Imagen del curso por encima del nombre del cuso.</li>
+<li><strong>Horizontal</strong>: Imagen del curso a la izquierda del nombre del curso, categoría y resumen; o</li>
+<li><strong>Lista</strong> in a table: Nombre del curso, categoría y resumen.</li>
+</ul>";s:21:"coursecontactlinktype";s:26:"Tipo de enlace de contacto";s:26:"coursecontactlinktype_desc";s:102:"Seleccione el tipo de enlace de contacto para el enlace de contacto en las etiquetas {coursecontacts}.";s:21:"coursecontactshowdesc";s:48:"Mostrar la descripción del perfil del contacto.";s:26:"coursecontactshowdesc_desc";s:99:"Si se habilita, mostrará la descripcion del perfil del contacto en las etiquetas {coursecontacts}.";s:20:"coursecontactshowpic";s:27:"Mostrar imagen del contacto";s:25:"coursecontactshowpic_desc";s:83:"Si se habilita, mostrará la imagen del contacto en las etiquetas {coursecontacts}.";s:12:"defaultemail";s:6:"&nbsp;";s:16:"defaultfirstname";s:6:"&nbsp;";s:14:"defaultsurname";s:6:"&nbsp;";s:15:"defaultusername";s:6:"&nbsp;";s:30:"disabled_customnav_description";s:395:"<strong>Aviso sobre soporte del menú personalizado</strong> - Para dar permiso a FilterCodes en su menú personalizado del sitio Moodle, puede necesitar personalizar su tema o el core de Moodle. <a href="https://github.com/michael-milette/moodle-filter_filtercodes#can-i-use-filtercodes-in-moodles-custom-menus">Información sobre cómo añadir soporte FilterCodes en menús personalizados</a>.";s:16:"enable_customnav";s:36:"Soporte de navegación personalizada";s:28:"enable_customnav_description";s:276:"<strong>Experimental</strong>: Permitir soporte a etiquetas FilterCode el menú de navegación de Moodle.
+Aviso: Sólo se conoce compatbilidad con temas basados en Clean y Boost sólo de Moodle 3.2 a 3.4. No filtra etiquetas en la página de configuración del tema de Moodle.";s:13:"enable_scrape";s:27:"Soporte de etiqueta scrape.";s:25:"enable_scrape_description";s:26:"Habilitar etiqueta scrape.";s:14:"enable_sesskey";s:40:"Soporte de etiqueta de clave de sesión.";s:26:"enable_sesskey_description";s:123:"Habilite globalmente la clave de sesión. Esta característica está deshabilitada en foros cuando se habilita globalmente.";s:12:"escapebraces";s:19:"Etiquetas de escape";s:17:"escapebraces_desc";s:403:"Cuando se marca esta opción, podrá mostrar etiquetas FilterCode sin que se interpreten por este filtro envolviéndolas entre [ corchetes ]. Esto puede ser muy útil cuando se crea documentación de FilterCodes para docentes y creadores de cursos en su sitio Moodle. <br><br>. Ejemplo: [{fullname}] no mostrará el nombre completo del usuario sin que mostrará la etiqueta {fullname} sin los corchetes.";s:10:"filtername";s:20:"Códigos de filtrado";s:11:"formcheckin";s:470:"<form action="{wwwroot}/local/contact/index.php" method="post" class="cf check-in">
+    <fieldset>
+        <input type="hidden" id="subject" name="subject" value="¡Presente!">
+        <input type="hidden" id="sesskey" name="sesskey" value="">
+        <script>document.getElementById("sesskey").value = M.cfg.sesskey;</script>
+        {recaptcha}
+    </fieldset>
+    <div>
+        <input type="submit" name="submit" id="submit" value="¡Estoy aquí!">
+    </div>
+</form>";s:13:"formcontactus";s:1886:"<form action="{wwwroot}/local/contact/index.php" method="post" class="cf contact-us">
+    <fieldset>
+        <div class="form-group">
+            <label for="name" id="namelabel" class="d-block">Su nombre <strong class="required">(required)</strong></label>
+            <input id="name" name="name" type="text" size="57" maxlength="45" pattern="[A-zÀ-ž]([A-zÀ-ž\s]){2,}"
+                    title="Minimum 3 letters/spaces." required="required" {readonly}{ifloggedin} disabled{/ifloggedin} value="{fullname}">
+        </div>
+        <div class="form-group">
+            <label for="email" id="emaillabel" class="d-block">Dirección de correo electrónico <strong class="required">(required)</strong></label>
+            <input id="email" name="email" type="email" size="57" maxlength="60"
+                    required="required" {readonly}{ifloggedin} disabled{/ifloggedin} value="{email}">
+        </div>
+        <div class="form-group">
+            <label for="subject" id="subjectlabel" class="d-block">Subject <strong class="required">(required)</strong></label>
+            <input id="subject" name="subject" type="text" size="57" maxlength="80" minlength="5"
+                    title="Cinco caracteres mínimo" required="required">
+        </div>
+        <div class="form-group">
+            <label for="message" id="messagelabel" class="d-block">Message <strong class="required">(required)</strong></label>
+            <textarea id="message" name="message" rows="5" cols="58" minlength="5"
+                    title="Cinco caracteres mínimo." required="required"></textarea>
+        </div>
+        <input type="hidden" id="sesskey" name="sesskey" value="">
+        <script>document.getElementById("sesskey").value = M.cfg.sesskey;</script>
+        {recaptcha}
+    </fieldset>
+    <div>
+        <input type="submit" name="submit" id="submit" value="Send">
+    </div>
+</form>";s:17:"formcourserequest";s:1999:"<form action="{wwwroot}/local/contact/index.php" method="post" class="cf new-course-request">
+    <fieldset>
+        <div class="form-group">
+            <label for="name" id="namelabel" class="d-block">Su nombre <strong class="required">(required)</strong></label>
+            <input id="name" name="name" type="text" size="57" maxlength="45" pattern="[A-zÀ-ž]([A-zÀ-ž\s]){2,}"
+                    title="Mínimo tres letras/espacios." required="required" {readonly}{ifloggedin} disabled{/ifloggedin} value="{fullname}">
+        </div>
+        <div class="form-group">
+            <label for="email" id="emaillabel" class="d-block">Dirección de correo electrónico <strong class="required">(required)</strong></label>
+            <input id="email" name="email" type="email" size="57" maxlength="60" required="required" {readonly}{ifloggedin} disabled{/ifloggedin} value="{email}">
+        </div>
+        <div class="form-group">
+            <label for="new_course_name" id="new_course_namelabel" class="d-block">Nombre propuesto para el nuevo curso <strong class="required">(required)</strong></label>
+            <input id="new_course_name" name="new_course_name" type="text" size="57" maxlength="80" minlength="5"
+                    title="Cinco caracteres mínimo." required="required">
+        </div>
+        <div class="form-group">
+            <label for="description" id="descriptionlabel" class="d-block">Descripción del curso <strong class="required">(required)</strong></label>
+            <textarea id="description" name="description" rows="5" cols="58" minlength="5"
+                    title="Cinco caracteres mínimo." required="required"></textarea>
+        </div>
+        <input type="hidden" id="sesskey" name="sesskey" value="">
+        <script>document.getElementById("sesskey").value = M.cfg.sesskey;</script>
+        {recaptcha}
+    </fieldset>
+    <div>
+        <input type="submit" name="submit" id="submit" value="Enviar solicitud para este curso">
+    </div>
+</form>";s:17:"formquickquestion";s:1091:"<form action="{wwwroot}/local/contact/index.php" method="post" class="cf contact-us">
+    <fieldset>
+        <div class="form-group">
+            <label for="subject" id="subjectlabel" class="d-block">Asunto <strong class="required">(required)</strong></label>
+            <input class="block" id="subject" name="subject" type="text" size="57" maxlength="80" minlength="5"
+                    title="Cinco caracteres mínimo." required="required">
+        </div>
+        <div class="form-group">
+            <label for="message" id="messagelabel" class="d-block">Mensaje <strong class="required">(required)</strong></label>
+            <textarea id="message" name="message" rows="5" cols="58" minlength="5"
+                    title="Cinco caracteres mínimo." required="required"></textarea>
+        </div>
+        <input type="hidden" id="sesskey" name="sesskey" value="">
+        <script>document.getElementById("sesskey").value = M.cfg.sesskey;</script>
+        {recaptcha}
+    </fieldset>
+    <div>
+        <input type="submit" name="submit" id="submit" value="Send">
+    </div>
+</form>";s:11:"formsupport";s:3105:"<form action="{wwwroot}/local/contact/index.php" method="post" class="cf support-request">
+    <fieldset>
+        <div class="form-group">
+            <label for="name" id="namelabel" class="d-block">Su nombre <strong class="required">(required)</strong></label>
+            <input id="name" name="name" type="text" size="57" maxlength="45" pattern="[A-zÀ-ž]([A-zÀ-ž\s]){2,}"
+                    title="Mínimo tres letras/espacios." required="required" {readonly}{ifloggedin} disabled{/ifloggedin} value="{fullname}">
+        </div>
+        <div class="form-group">
+            <label for="email" id="emaillabel" class="d-block">Dirección de correo electrónico <strong class="required">(required)</strong></label>
+            <input id="email" name="email" type="email" size="57" maxlength="60" required="required" {readonly}{ifloggedin} disabled{/ifloggedin} value="{email}">
+        </div>
+        <div class="form-group">
+            <label for="subject" id="subjectlabel" class="d-block">Asunto <strong class="required">(required)</strong></label>
+            <select id="subject" name="subject" required="required">
+                <option label="Elija un asunto"></option>
+                <option>No puedo cambiar mi contraseña</option>
+                <option>No puedo autenticarme</option>
+                <option value="Suggestion">Tengo una sugerencia</option>
+                <option value="Error message">Me sale un mensaje de error</option>
+                <option value="System error">Algo no está funcionando como debería</option>
+                <option value="Course">Tengo dificultades para acceder a un curso a al contenido de un curso</option>
+                <option value="Other reason">Otros (por favor, especifique)</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="specific_subject" id="specifylabel" class="d-block">Asunto específico o nombre del curso&nbsp;<strong class="required">(required)</strong></label>
+            <input type="text" id="specific_subject" name="specific_subject" size="57" maxlength="80" required="required">
+        </div>
+        <div class="form-group">
+            <label for="url" id="urllabel" class="d-block">Especifique dirección URL</label>
+            <input type="url" id="url" name="url" size="57" maxlength="80" value="{referer}">
+        </div>
+        <div class="form-group">
+            <label for="description" id="descriptionlabel" class="d-block">Descripción y detalles paso a paso de cómo reproducir el problema&nbsp;<strong class="required">(required)</strong></label>
+            <textarea id="description" name="description" rows="5" cols="58" minlength="5"
+                    title="Mínimo cinco caracteres." required="required"></textarea>
+        </div>
+        <input type="hidden" id="sesskey" name="sesskey" value="">
+        <script>document.getElementById("sesskey").value = M.cfg.sesskey;</script>
+        {recaptcha}
+    </fieldset>
+    <div>
+        <input type="submit" name="submit" id="submit" value="Enviar solicitud de ayuda">
+    </div>
+</form>";s:20:"globaltagcontentdesc";s:183:"Este es el contenido que reemplazará su etiqueta global. Ejemplo: si su etiqueta se llama "{global_ciudad}", esa etiqueta erá reemplazada por el contenido introducido en este campo.";s:21:"globaltagcontenttitle";s:9:"Contenido";s:14:"globaltagcount";s:30:"Número de etiquetas globales.";s:18:"globaltagcountdesc";s:125:"Seleccione el número de etiquetas que desea definir. Para un rendimiento óptimo, sólo seleccione la cantidad que necesite.";s:20:"globaltagheadingdesc";s:84:"Defina sus etiquetas globales propias, a veces también llamadas "bloques globales".";s:21:"globaltagheadingtitle";s:33:"Etiquetas globales personalizadas";s:17:"globaltagnamedesc";s:255:"Esto será parte de su nombre de etiquetas, con el prefijo "global_". Ejemplo: si introduce "ciudad" aquí, su etiqueta se llamará {global_ciudad}. Debe ser una cadena sencilla sólo con letras. No se permiten espacios, números ni caracteres especiales.";s:18:"globaltagnametitle";s:17:"Etiqueta: global_";s:20:"hidecompletedcourses";s:24:"Ocultar cursos completos";s:25:"hidecompletedcourses_desc";s:87:"Habilitar para que el filtro no saque cursos completos en los listados  {mycoursesmenu}";s:24:"ifprofilefiedonlyvisible";s:33:"Sólo visible {ifprofile_field_}.";s:29:"ifprofilefiedonlyvisible_desc";s:276:"Cuando se marca, restringe la etiqueta {ifprofile_field_...} para acceder sólo a campos visibles del perfil de usuario. Los campos ocultos pueden comportarse como si estuvieran en blanco. Si no se marca, esta etiqueta también estará disponible para marcar archivos ocultos.";s:8:"moremenu";s:4:"Más";s:10:"narrowpage";s:16:"Página estrecha";s:15:"narrowpage_desc";s:142:"Habilite esta opción para optimizar la información si Moodle está usando un tema con ancho de página limitado (p.e., Boost en Moodle 4.0+)";s:18:"nocompletedcourses";s:74:"Ninguno de los cursos en que usted participa se ha marcado como completado";s:12:"notavailable";s:13:"No disponible";s:11:"pagebuilder";s:38:"Page builder (constructor de páginas)";s:15:"pagebuilderlink";s:30:"https://www.layoutit.com/build";s:11:"photoeditor";s:29:"Photo editor (editor de foto)";s:15:"photoeditorlink";s:25:"https://pixlr.com/editor/";s:10:"pluginname";s:12:"Filter Codes";s:16:"privacy:metadata";s:79:"El plugin Filter Codes no almacena ningún dato personal sobre ningún usuario.";s:9:"screenrec";s:20:"Grabador de pantalla";s:13:"screenreclink";s:31:"https://screenapp.io/#/recordin";s:23:"showhiddenprofilefields";s:32:"Mostrar campos ocultos de perfil";s:28:"showhiddenprofilefields_desc";s:118:"Habilite la etiqueta {profile_field_...} para procesar todos los campos de perfil incluyendo los ocultados al usuario.";s:5:"sizeb";s:1:"B";s:6:"sizeeb";s:2:"EB";s:6:"sizegb";s:2:"GB";s:6:"sizekb";s:2:"KB";s:6:"sizemb";s:2:"MB";s:6:"sizetb";s:2:"TB";s:6:"sizeyb";s:2:"YB";s:6:"sizezb";s:2:"ZB";s:15:"teamcardsformat";s:29:"Formato de tarjetas de equipo";s:20:"teamcardsformat_desc";s:531:"Elija cómo aparecerán los miembros del equipo en la etiqueta {teamcards}.<br>
+<ul>
+<li>Nada: Muestra solamente la imagen y nombre como una tarjeta sin la descripción del usuario.</li>
+<li>Icono: Como "Nada", salvo que la descripción del usuario aparece en una burbuja emergente de información.</li>
+<li>Breve: Como "Nada" pero muestra la descripción bajo la imagen y nombre del usuario.</li>
+<li>Detallado: Formato de lista. Recomendado si los miembros de su equipo tienden a tener descripciones de usuario largas.</li>
+</ul>";s:17:"teamcardslinktype";s:26:"Tiempo de enlace de equipo";s:22:"teamcardslinktype_desc";s:217:"Elija el tipo de enlace para el enlace de miembros de equipo en la etiqueta {teamcards}. Aviso: La foto se enlazará directamente con el perfil cuando el usuario se autentique independientemente de lo que elija aquí.";s:9:"unenrolme";s:29:"Desmatricularme de este curso";s:7:"verbose";s:9:"Detallado";s:8:"wishlist";s:14:"Lisa de deseos";s:12:"wishlist_add";s:39:"Añadir este curso a la lista de deseos";s:18:"wishlist_nocourses";s:25:"No hay cursos en la lista";s:15:"wishlist_remove";s:31:"Eliminar este curso de la lista";}

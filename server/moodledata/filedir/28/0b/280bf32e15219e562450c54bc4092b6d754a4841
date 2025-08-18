@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+
+  <!-- 1. Copiar -->
+  <question type="multichoice">
+    <name><text>PC-01 · Copiar texto</text></name>
+    <questiontext format="html"><text><![CDATA[<p>¿Cuál es el comando que se utiliza para <strong>copiar</strong> texto?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Usa Ctrl + C para copiar.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>ctrl + c</text></answer>
+    <answer fraction="0"><text>ctrl + v</text></answer>
+    <answer fraction="0"><text>ctrl + e</text></answer>
+    <answer fraction="0"><text>ctrl + s</text></answer>
+  </question>
+
+  <!-- 2. Pegar -->
+  <question type="multichoice">
+    <name><text>PC-02 · Pegar texto</text></name>
+    <questiontext format="html"><text><![CDATA[<p>¿Cuál es el comando que se utiliza para <strong>pegar</strong> texto?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Usa Ctrl + V para pegar.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>ctrl + v</text></answer>
+    <answer fraction="0"><text>ctrl + c</text></answer>
+    <answer fraction="0"><text>ctrl + b</text></answer>
+    <answer fraction="0"><text>ctrl + p</text></answer>
+  </question>
+
+  <!-- 3. Deshacer -->
+  <question type="multichoice">
+    <name><text>PC-03 · Deshacer acción</text></name>
+    <questiontext format="html"><text><![CDATA[<p>¿Cuál es el comando que se utiliza para <strong>deshacer</strong> la última acción?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Usa Ctrl + Z para deshacer.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>ctrl + z</text></answer>
+    <answer fraction="0"><text>ctrl + c</text></answer>
+    <answer fraction="0"><text>ctrl + v</text></answer>
+    <answer fraction="0"><text>ctrl + s</text></answer>
+  </question>
+
+  <!-- 4. ¿Qué es Excel? -->
+  <question type="multichoice">
+    <name><text>PC-04 · ¿Qué es Excel?</text></name>
+    <questiontext format="html"><text><![CDATA[<p>¿Qué es <strong>Microsoft Excel</strong>?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Excel es una aplicación de hojas de cálculo para cálculos y análisis de datos.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>Un programa de Office de hojas de cálculo para realizar cálculos y análisis de datos.</text></answer>
+    <answer fraction="0"><text>Un programa de Office para editar fotografías.</text></answer>
+    <answer fraction="0"><text>Un programa para grabar CD&apos;s.</text></answer>
+    <answer fraction="0"><text>Un navegador web.</text></answer>
+  </question>
+
+  <!-- 5. Cambiar de ventana/aplicación -->
+  <question type="multichoice">
+    <name><text>PC-05 · Cambiar de ventana</text></name>
+    <questiontext format="html"><text><![CDATA[<p>¿Cuál es el atajo de teclado para <strong>cambiar de ventana o aplicación activa</strong> en el sistema?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Alt + Tab permite cambiar entre ventanas abiertas.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>alt + tabulador</text></answer>
+    <answer fraction="0"><text>alt + shift</text></answer>
+    <answer fraction="0"><text>alt + z</text></answer>
+    <answer fraction="0"><text>alt + bloque mayús</text></answer>
+  </question>
+
+  <!-- 6. Excel tiene hojas de cálculo (Verdadero/Falso) -->
+  <question type="truefalse">
+    <name><text>PC-06 · Excel tiene hojas de cálculo</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Excel cuenta con hojas de cálculo</strong>.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Verdadero. Excel trabaja con hojas y libros de cálculo.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <!-- 7. Excel - activar Filtro (atajo) (Respuesta corta) -->
+  <question type="shortanswer">
+    <name><text>PC-07 · Excel · Atajo Filtro</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Escribe el <strong>atajo de teclado</strong> que activa o desactiva el Filtro (Autofiltro) en Excel.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[El atajo es Ctrl+Shift+L (Control + Mayús + L).]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <usecase>0</usecase>
+    <answer fraction="100"><text>Ctrl+Shift+L</text></answer>
+    <answer fraction="100"><text>CTRL+SHIFT+L</text></answer>
+    <answer fraction="100"><text>Ctrl + Shift + L</text></answer>
+    <answer fraction="100"><text>Control+Mayús+L</text></answer>
+    <answer fraction="100"><text>Control + Mayús + L</text></answer>
+    <answer fraction="100"><text>Ctrl+Mayús+L</text></answer>
+    <answer fraction="100"><text>Ctrl + Mayús + L</text></answer>
+  </question>
+
+  <!-- 8. Pestaña de Ordenar/Filtrar -->
+  <question type="multichoice">
+    <name><text>PC-08 · Excel · Pestaña Ordenar/Filtrar</text></name>
+    <questiontext format="html"><text><![CDATA[<p>¿En qué <strong>pestaña</strong> de la cinta de opciones de Excel se encuentran <em>Ordenar</em> y <em>Filtro</em>?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Se encuentran en la pestaña <strong>Datos</strong>.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0"><text>Inicio</text></answer>
+    <answer fraction="0"><text>Insertar</text></answer>
+    <answer fraction="0"><text>Fórmulas</text></answer>
+    <answer fraction="100"><text>Datos</text></answer>
+  </question>
+
+  <!-- 9. Fórmula de suma -->
+  <question type="shortanswer">
+    <name><text>PC-09 · Excel · Fórmula SUMA</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Escribe la fórmula correcta para <strong>sumar</strong> el rango A1 a A10 en Excel.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Usa =SUMA(A1:A10).]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <usecase>0</usecase>
+    <answer fraction="100"><text>=SUMA(A1:A10)</text></answer>
+    <answer fraction="100"><text>SUMA(A1:A10)</text></answer>
+  </question>
+
+  <!-- 10. Guardar archivo -->
+  <question type="multichoice">
+    <name><text>PC-10 · Guardar archivo</text></name>
+    <questiontext format="html"><text><![CDATA[<p>¿Cuál es el comando de teclado para <strong>guardar</strong> un archivo?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[Usa Ctrl + S para guardar.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>ctrl + s</text></answer>
+    <answer fraction="0"><text>ctrl + g</text></answer>
+    <answer fraction="0"><text>ctrl + n</text></answer>
+    <answer fraction="0"><text>ctrl + o</text></answer>
+  </question>
+
+</quiz>

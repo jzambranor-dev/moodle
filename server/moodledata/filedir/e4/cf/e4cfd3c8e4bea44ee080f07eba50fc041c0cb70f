@@ -1,0 +1,40 @@
+// 1. Años de experiencia laboral total (máx 6.25 pts)
+::Años de experiencia laboral total::
+¿Cuántos años de experiencia laboral tienes en total?
+{
+~%25% Menos de 6 meses
+~%50% Entre 6 meses y 1 año
+~%75% Entre 1 y 3 años
+~%100% Más de 3 años
+}
+
+// 2. Experiencia en el área del cargo (máx 6.25 pts)
+::Experiencia en el área del cargo::
+¿Cuántos años de experiencia tienes en el área del cargo al que postulas?
+{
+~%0% Ninguna
+~%33.3333% Menos de 1 año
+~%66.6667% Entre 1 y 3 años
+~%100% Más de 3 años
+}
+
+// 3. Funciones realizadas en empleos anteriores (selección múltiple, máx 6.25 pts)
+::Funciones realizadas::
+Selecciona las funciones que hayas desempeñado en trabajos anteriores.
+{
+~%20% Atención al cliente presencial
+~%20% Atención al cliente telefónica
+~%20% Manejo de caja / facturación
+~%20% Uso de herramientas digitales para el trabajo
+~%20% Capacitación de personal
+}
+
+// 4. Disponibilidad para incorporarse al cargo (máx 6.25 pts)
+::Disponibilidad para incorporación::
+¿Cuál es tu disponibilidad para iniciar el trabajo?
+{
+~%100% Inmediata
+~%75% 1 semana
+~%50% 2 semanas
+~%25% Más de 2 semanas
+}

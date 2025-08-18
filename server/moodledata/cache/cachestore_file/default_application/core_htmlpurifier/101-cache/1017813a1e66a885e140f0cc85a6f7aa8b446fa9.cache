@@ -1,0 +1,5 @@
+s:746:"Ya no se admiten actividades de herramientas externas configuradas manualmente. No se preocupe, esta actividad seguirá funcionando tal como está, pero ya no podrá realizar cambios en la configuración de la herramienta aquí.
+<br /><br />
+Para realizar cambios en la herramienta o crear nuevas actividades con ella, la herramienta debe añadirse a su curso en Curso &gt; Más &gt; Herramientas externas de LTI. Después podrá crear nuevas actividades seleccionando la herramienta directamente en el selector de Actividad.
+<br /><br />
+Puede leer más sobre cómo añadir herramientas externas de LTI en la documentación <a href="https://docs.moodle.org/500/es/External_tool" target="_blank" rel="noreferrer noopener">Herramienta externa</a>.";

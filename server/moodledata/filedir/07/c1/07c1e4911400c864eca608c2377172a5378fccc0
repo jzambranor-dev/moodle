@@ -1,0 +1,41 @@
+
+// 1. Años de experiencia laboral total
+::Años de experiencia laboral total:: 
+¿Cuántos años de experiencia laboral tienes en total?
+{
+~Menos de 6 meses
+~Entre 6 meses y 1 año
+~Entre 1 y 3 años
+~Más de 3 años
+}
+
+// 2. Experiencia en el área del cargo
+::Experiencia en el área del cargo::
+¿Cuántos años de experiencia tienes en el área del cargo al que postulas?
+{
+~Ninguna
+~Menos de 1 año
+~Entre 1 y 3 años
+~Más de 3 años
+}
+
+// 3. Funciones realizadas en empleos anteriores (selección múltiple)
+::Funciones realizadas::
+Selecciona las funciones que hayas desempeñado en trabajos anteriores.
+{
+~Atención al cliente presencial
+~Atención al cliente telefónica
+~Manejo de caja / facturación
+~Uso de herramientas digitales para el trabajo
+~Capacitación de personal
+}
+
+// 4. Disponibilidad para incorporarse al cargo
+::Disponibilidad para incorporación::
+¿Cuál es tu disponibilidad para iniciar el trabajo?
+{
+~Inmediata
+~1 semana
+~2 semanas
+~Más de 2 semanas
+}

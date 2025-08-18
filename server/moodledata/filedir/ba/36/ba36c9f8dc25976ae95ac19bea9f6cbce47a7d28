@@ -1,0 +1,99 @@
+// Banco de preguntas: Prueba de computación (10 preguntas, 1 punto c/u)
+
+// 1. Copiar
+::PC-01 Copiar texto::
+¿Cuál es el comando que se utiliza para copiar textos?
+{
+~ ctrl + v
+= ctrl + c
+~ ctrl + e
+~ ctrl + s
+}
+
+// 2. Pegar
+::PC-02 Pegar texto::
+¿Cuál es el comando que se utiliza para pegar textos?
+{
+= ctrl + v
+~ ctrl + c
+~ ctrl + b
+~ ctrl + p
+}
+
+// 3. Deshacer
+::PC-03 Deshacer acción::
+¿Cuál es el comando que se utiliza para deshacer una acción realizada?
+{
+~ ctrl + c
+~ ctrl + v
+= ctrl + z
+~ ctrl + s
+}
+
+// 4. ¿Qué es Excel?
+::PC-04 ¿Qué es Excel?::
+¿Qué es Microsoft Excel?
+{
+~ Un programa de office para sumar y restar únicamente.
+~ Un programa de office para realizar cálculos matemáticos y editar fotografías.
+~ Un programa de office para grabar CD's de matemáticas.
+= Un programa de office conformado por hojas de cálculo para realizar diversos cálculos y análisis de datos.
+}
+
+// 5. Cambiar de ventana/aplicación
+::PC-05 Cambiar de ventana::
+¿Cuál es el comando de teclado para cambiar de ventana o aplicación activa en el sistema?
+{
+= alt + tabulador
+~ alt + shift
+~ alt + z
+~ alt + bloque mayús
+}
+
+// 6. Excel tiene hojas de cálculo
+::PC-06 Excel con hojas de cálculo::
+¿Excel cuenta con hojas de cálculo?
+{
+T
+}
+
+// 7. Excel - activar Filtro (atajo)
+::PC-07 Excel Filtro (atajo)::
+Escribe el atajo de teclado que activa o desactiva el Filtro (Autofiltro) en Excel.
+{
+= Ctrl+Shift+L
+= CTRL+SHIFT+L
+= Ctrl + Shift + L
+= Control+Mayús+L
+= Control + Mayús + L
+= Ctrl+Mayús+L
+= Ctrl + Mayús + L
+}
+
+// 8. Excel - pestaña de ordenar y filtrar
+::PC-08 Excel pestaña Ordenar/Filtrar::
+¿En qué pestaña de la cinta de opciones de Excel se encuentran los comandos <i>Ordenar</i> y <i>Filtro</i>?
+{
+~ Inicio
+~ Insertar
+~ Fórmulas
+= Datos
+}
+
+// 9. Excel - fórmula de suma
+::PC-09 Excel fórmula SUMA::
+Escribe la fórmula correcta para sumar el rango de A1 a A10 en Excel.
+{
+= =SUMA(A1:A10)
+= SUMA(A1:A10)
+}
+
+// 10. Guardar archivo
+::PC-10 Guardar archivo::
+¿Cuál es el comando de teclado para guardar un archivo?
+{
+= ctrl + s
+~ ctrl + g
+~ ctrl + n
+~ ctrl + o
+}
